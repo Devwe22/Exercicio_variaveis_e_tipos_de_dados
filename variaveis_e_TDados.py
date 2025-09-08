@@ -1,3 +1,5 @@
+# Módulo | Python: Variáveis & tipos de dados
+
 # Google Colab
 
 print("Olá mundo!")
@@ -49,3 +51,4 @@ print(f'\nExercício 4 - Booleanos:')
 print(f'O valor de x é: {x}')
 
 ![Descrição da Imagem](https://polijunior.com.br/wp-content/uploads/2024/07/python_hero_image.png)
+
